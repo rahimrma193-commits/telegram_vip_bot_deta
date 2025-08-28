@@ -1,0 +1,10 @@
+name: telegram-vip-bot
+services:
+  - name: web
+    engine: python3.11
+    run: python main.py
+    env:
+      - BOT_TOKEN
+      - ADMIN_ID
+      - VIP_INVITE_LINK
+      - ADMIN_SECRET

@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>لوحة تحكم VIP</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <h1>لوحة تحكم المشتركين (VIP)</h1>
+      <div class="meta">عرض إثباتات الدفع الواردة من البوت</div>
+    </header>
+
+    <section class="controls">
+      <input type="text" id="q" placeholder="ابحث باسم المستخدم أو الطريقة..." />
+      <select id="method">
+        <option value="">كل الطرق</option>
+        <option value="paypal">PayPal</option>
+        <option value="baridi">BaridiMob</option>
+        <option value="usdt">USDT</option>
+      </select>
+      <select id="sort">
+        <option value="date_desc">الأحدث أولاً</option>
+        <option value="date_asc">الأقدم أولاً</option>
+      </select>
+      <button id="refresh">تحديث</button>
+      <span id="count"></span>
+    </section>
+
+    <section id="list" class="cards"></section>
+
+    <footer>© VIP Trading — إدارة الاشتراكات</footer>
+  </div>
+  <script src="/static/app.js"></script>
+</body>
+</html>
